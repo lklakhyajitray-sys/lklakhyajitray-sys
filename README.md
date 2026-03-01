@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on: Turning complex problems into clean, scalable code.<br>👯 I'm looking to collaborate on: High-impact projects that actually change the way people live.<br>🤔 I'm looking for help with: Mastering the art of system design and FAANG interview strategies.<br>🌱 I'm currently learning: The secret language of distributed systems and cloud architecture.<br>💬 Ask me about: My dream of shipping code for millions of users and why I’m obsessed with the process.<br>⚡ Fun fact: My code is like the Brahmaputra—it’s always moving, occasionally unpredictable, but it always reaches its destination.
+🔭I'm currently working on: Turning complex problems into clean, scalable code.<br>👯 I'm looking to collaborate on: High-impact projects that actually change the way people live.<br>🤔 I'm looking for help with: Mastering the art of system design and FAANG interview strategies.<br>🌱 I'm currently learning: The secret language of distributed systems and cloud architecture.<br>💬 Ask me about: My dream of shipping code for millions of users and why I’m obsessed with the process.<br>⚡ Fun fact: My code is like the Brahmaputra—it’s always moving, occasionally unpredictable, but it always reaches its destination.
 
 
 ## 🌐 Socials:
